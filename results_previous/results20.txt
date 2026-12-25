@@ -1,0 +1,582 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE-edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="index,follow" />
+    <link rel="icon" href="./image/tennis-ball.ico" type="image/x-icon">
+    <title>九州大学硬式庭球部-2020年度試合結果</title>
+    <!--stylesheet-->
+    <script src="../style/headermenu.js"></script>
+    <script src="../style/resultsscroll.js"></script>
+    <link href="../style/common.css" rel="stylesheet">
+    <link href="../style/results.css" rel="stylesheet">
+  </head>
+  <body>
+    <!--header common-->
+    <header class="header">
+      <div class="upper-header">
+        <a class="header-logo" href="../index.html">
+          <img src="../image/logo.svg" alt="QUTT-logo">
+        </a>
+        <button class="menu-button" id="menuButton">&#9776;</button>
+        <ul class="menu-list" id="menuList">
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="./about.html">about us</a></li>
+          <li><a href="../member/member.html">member</a></li>
+          <li><a href="../results/resultstop.html">result</a></li>
+          <li><a href="../link/link.html">LINK</a></li>
+          <li><a href="../contact/contact.html">contact</a></li>
+          <li><a href="../obog/obog.html">for OBOG</a></li>
+        </ul>
+      </div>
+      <div class="lower-header">
+        <nav class="menu">
+          <ul class="header-menu-list">
+            <li><a href="../index.html" class="btn4">HOME</a></li>
+            <li><a href="../about/about.html" class="btn4">about</a></li>
+            <li><a href="../member/member.html" class="btn4">member</a></li>
+            <li><a href="./resultstop.html" class="btn2">result</a></li>
+            <li><a href="../link/link.html" class="btn4">LINK</a></li>
+            <li><a href="../contact/contact.html" class="btn4">contact</a></li>
+            <li><a href="../obog/obog.html" class="btn4">OBOG</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!--header end-->
+
+    <h1 class="title">result</h1>
+
+    <!--top menu common-->
+    <section class="team-or-indivi">
+      <p class="selected-year">2020年度</p>
+    </section>
+    <section class="year-to-choose">
+      <li class="year"><a href="./results24.html">2024年度</a></li>
+      <li class="year"><a href="./results23.html">2023年度</a></li>
+      <li class="year"><a href="./results22.html">2022年度</a></li>
+      <li class="year"><a href="./results21.html">2021年度</a></li>
+      <li class="year"><a href="./results19.html">2019年度</a></li>
+      <li class="year"><a href="./results18.html">2018年度</a></li>
+      <li class="year"><a href="./results17.html">2017年度</a></li>
+      <li class="year"><a href="./results16.html">2016年度</a></li>
+      <li class="year"><a href="./results15.html">2015年度</a></li>
+      <li class="year"><a href="./results14.html">2014年度</a></li>
+      <li class="year"><a href="./results13.html">2013年度</a></li>
+      <li class="year"><a href="./results12.html">2012年度</a></li>
+      <li class="year"><a href="./results11.html">2011年度</a></li>
+      <li class="year"><a href="./results10.html">2010年度</a></li>
+    </section>
+    <!--top menu end-->
+
+    <!--scroll top-->
+    <div id="scrollToTop" onclick="scrollToTop()">
+      ↑
+    </div>
+
+    <main>
+      <!--main 個人戦-->
+      <h3 class="match-category" id="kojin">2020年度試合結果　個人戦</h3>
+
+      <!--新進-->
+      <hr class="j">
+      <h4 class="match-title">2020年度九州学生新進テニストーナメント本戦出場者</h4>
+      <h5 class="match-title-sub">会場:春日公園テニスコート　(2021.03.08~ 03.13)</h5>
+      <hr class="j">
+      <div class="members">
+        <div>
+          <p class="sord">シングルス</p>
+          <div class="list">
+            <p class="name">杉本 勇勅</li>
+            <p class="name">小野 舜平</li>
+            <p class="name">田中 大輝</li>
+            <p class="name">松原 慎治</li>
+            <p class="name">山浦 淳輝</li>
+            <p class="name">吉岡 信吾</li>
+            <p class="name">白水 渓花</li>
+          </div>
+        </div>
+        <div>
+          <p class="sord">ダブルス</p>
+          <div class="list">
+            <p class="name">杉本・小野 組</li>
+            <p class="name">谷本・吉岡 組</li>
+            <p class="name">今橋・若松 組</li>
+            <p class="name">山田・池田 組</li>
+            <p class="name">保富・真島 組</li>
+            <p class="name">田中・松原 組</li>
+            <p class="name">山浦・平岡(熊学大) 組</li>
+          </div>
+        </div>
+      </div>
+      <hr class="j">
+      <h4 class="match-title">2020年度九州学生新進テニストーナメント試合結果</h4>
+      <hr class="j">
+
+      <br>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス1R</th>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>杉本勇勅</td>
+          <td>6-3 6-3</td>
+          <td>竹市竜司(鹿大)</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>小野舜平</td>
+          <td>6-3 6-4</td>
+          <td>永井裕章(別府大)</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>田中大輝</td>
+          <td>6-0 6-4</td>
+          <td>鬼塚祐輔(西南大)</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>松原慎治</td>
+          <td>3-6 6(5)-7</td>
+          <td>小泉連太朗(福大)</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>山浦淳輝</td>
+          <td>6-1 6-0</td>
+          <td>井上真太郎(長国大)</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>吉岡信吾</td>
+          <td>1-6 3-6</td>
+          <td>高妻虎太郎(福大)</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス2R</th>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>杉本勇勅</td>
+          <td>6-3 6-2</td>
+          <td>松村雄大(九共大)</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>小野舜平</td>
+          <td>3-6 6-3 6-1</td>
+          <td>菖蒲谷大地(九共大)</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>山浦淳輝</td>
+          <td>7-5 5-7 6-4</td>
+          <td>藤浪巧(福大)</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>田中大輝</td>
+          <td>0-6 3-6</td>
+          <td>梶原颯大(福大)</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス3R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>杉本勇勅</td>
+          <td>6-1 6(0)-7 1-6</td>
+          <td>小泉連太朗(福大)</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>小野舜平</td>
+          <td>2-6 4-6</td>
+          <td>辻陽平(福大)</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>山浦淳輝</td>
+          <td>4-6 2-6</td>
+          <td>狩行紀希(鹿体大)</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子ダブルス1R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>杉本・小野</td>
+          <td>3-6 3-6</td>
+          <td>相馬・藤浪（福大）</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>谷本・吉岡</td>
+          <td>6-2 6-2</td>
+          <td>田中・松原</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>今橋・若松</td>
+          <td>6-4 6-2</td>
+          <td>宮島・稲垣（九共大）</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>山田・池田</td>
+          <td>0-6 0-6</td>
+          <td>松田・原田（鹿体大）</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>保富・真島</td>
+          <td>5-7 2-6</td>
+          <td>梶原・井上（福大）</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>山浦・平岡(熊学大)</td>
+          <td>6-4 6-3</td>
+          <td>前川・吉里（長国大）</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子ダブルス2R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>谷本・吉岡</td>
+          <td>2-6 2-6</td>
+          <td>日野・原田(九共大)</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>今橋・若松</td>
+          <td>0-6 1-6</td>
+          <td>井上・平野(福大)</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>山浦・平岡</td>
+          <td>7-6(8) 0-6 4-10</td>
+          <td>相馬・藤浪(福大)</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">女子ダブルス1R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>桐山・白水</td> 
+          <td>3-6 4-6</td>
+          <td>赤堀・守田(福大)</td> 
+          <td>&cir;</td> 
+        </tr>
+      </table>
+
+
+      <!--インカレ-->
+      <hr class="j">
+      <h4 class="match-title">2020年度全日本学生選手権出場者</h4>
+      <h5 class="match-title-sub">会場:四日市テニスセンター　(2020.11.17 ~ 11.24)</h5>
+      <hr class="j">
+      <div class="members">
+        <div>
+          <p class="sord">シングルス</p>
+          <div class="list">
+            <p class="name">伊南陽介</p>
+          </div>
+        </div>
+        <div>
+          <p class="sord">ダブルス</p>
+          <div class="list">
+          </div>
+        </div>
+      </div>
+
+      <hr class="j">
+      <h4 class="match-title">2023年度全日本学生選手権試合結果</h4>
+      <hr class="j">
+
+      <br>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス1R</th>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>伊南陽介</td> 
+          <td>6-3 6-2</td>
+          <td>伊藤昴(北海学園)</td> 
+          <td>&times;</td> 
+        </tr>
+      </table>
+    
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス2R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>伊南陽介</td> 
+          <td>0-6 3-6</td>
+          <td>木元風哉(早稲田大)</td> 
+          <td>&cir;</td> 
+        </tr>
+      </table>
+    
+      <br>
+      <br>
+    
+      <!--夏季-->
+      <hr class="j">
+      <h4 class="match-title">2020年度九州学生夏季テニス選手権大会本戦出場者</h4>
+      <h5 class="match-title-sub">会場:グローバルアリーナ　(2020.11.01 ~ 11.08)</h5>
+      <hr class="j">
+      <div class="members">
+        <div>
+          <p class="sord">シングルス</p>
+          <div class="list">
+            <p class="name">伊南 陽介</p>
+            <p class="name">豊國 想太</p>
+            <p class="name">鬼澤 諒介</p>
+            <p class="name">杉本 勇勅</p>
+            <p class="name">小野 舜平</p>
+            <p class="name">山浦 淳輝</p>
+            <p class="name">吉岡 信吾</p>
+          </div>
+        </div>
+        <div>
+          <p class="sord">ダブルス</p>
+          <div class="list">
+            <p class="name">伊南・豊國 組</p>
+            <p class="name">尾形・杉本 組</p>
+            <p class="name">小野・山浦 組</p>
+            <p class="name">田中・松原 組</p>
+            <p class="name">吉岡・真島 組</p>
+          </div>
+        </div>
+      </div>
+
+      <hr class="j">
+      <h4 class="match-title">2020年度九州学生夏季テニス選手権大会試合結果</h4>
+      <hr class="j">
+
+      <br>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス1R</th>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>伊南陽介</td>
+          <td>8-6</td>
+          <td>山内風人(福教大)</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>豊國想太</td>
+          <td>9-7</td>
+          <td>鐘ヶ江憲成(九共大)</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>鬼澤諒介</td>
+          <td>3-8</td>
+          <td>中嶋峻大(熊大)</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>杉本勇勅</td>
+          <td>8-1</td>
+          <td>尾方陸斗(西南大)</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>小野舜平</td>
+          <td>4-8</td>
+          <td>溝川拓夢(長国大)</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>山浦淳輝</td>
+          <td>6-8</td>
+          <td>吉里伸太(長国大)</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>吉岡信吾</td>
+          <td>4-8</td>
+          <td>杉本佳加(鹿体大)</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス2R</th>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>伊南陽介</td>
+          <td>8-6</td>
+          <td>藤浪巧(福大)</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>豊國想太</td>
+          <td>4-8</td>
+          <td>前川政太郎(長国大)</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>杉本勇勅</td>
+          <td>4-8</td>
+          <td>木村孝輝(熊学大)</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス3R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>伊南陽介</td> 
+          <td>6-8</td>
+          <td>松田佳親(鹿体大)</td> 
+          <td>&cir;</td> 
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子ダブルス1R</th>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>豊國・伊南</td>
+          <td>8-2</td>
+          <td>川畑・須賀（久大）</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>尾形・杉本</td>
+          <td>1-8</td>
+          <td>辻・藤井（福大）</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>小野・山浦</td>
+          <td>4-8</td>
+          <td>藤田・吉里（長国大）</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>田中・松原</td>
+          <td>5-8</td>
+          <td>杉本・松田（鹿体大）</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>吉岡・真島</td>
+          <td>0-8</td>
+          <td>相馬・藤浪（福大）</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子ダブルス2R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>伊南・豊國</td> 
+          <td>3-8</td>
+          <td>辻・藤井(福大)</td> 
+          <td>&cir;</td> 
+          </tr>
+      </table>
+    </main>
+    <!--main end-->
+
+
+    <!--footer common-->
+    <footer class="footer">
+      <nav class="footer-menu">
+        <ul class="footer-menu-list">
+          <li class="footer-menu"><a href="../index.html">HOME</a></li>
+          <li class="footer-menu"><a href="../link/link.html">LINK</a></li>
+          <li class="footer-menu"><a href="../about/about.html">about us</a></li>
+          <li class="footer-menu"><a href="../contact/contact.html">contact</a></li>
+          <li class="footer-menu"><a href="../member/member.html">member</a></li>
+          <li class="footer-menu"><a href="../obog/obog.html">for OBOG</a></li>
+          <li class="footer-menu"><a href="./resultstop.html">result</a></li>
+        </ul>
+      </nav>
+      <div class="footer-right">
+        <a class="footer-logo" href="../index.html">
+          <img src="../image/logo.svg" alt="QUTT-logo">
+        </a>
+        <p class="copyright">&copy;2024 Kyushu University Tennis Team; All Rights Reserved</p>
+      </div>
+    </footer>
+    <!--footer end-->
+  </body>
+</html>

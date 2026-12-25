@@ -1,0 +1,1650 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE-edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="index,follow" />
+    <link rel="icon" href="./image/tennis-ball.ico" type="image/x-icon">
+    <title>九州大学硬式庭球部-2024年度試合結果</title>
+    <!--stylesheet-->
+    <script src="../style/headermenu.js"></script>
+    <script src="../style/resultsscroll.js"></script>
+    <link href="../style/common.css" rel="stylesheet">
+    <link href="../style/results.css" rel="stylesheet">
+  </head>
+  <body>
+    <!--header common-->
+    <header class="header">
+      <div class="upper-header">
+        <a class="header-logo" href="../index.html">
+          <img src="../image/logo.svg" alt="QUTT-logo">
+        </a>
+        <button class="menu-button" id="menuButton">&#9776;</button>
+        <ul class="menu-list" id="menuList">
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="./about.html">about us</a></li>
+          <li><a href="../member/member.html">member</a></li>
+          <li><a href="../results/resultstop.html">result</a></li>
+          <li><a href="../link/link.html">LINK</a></li>
+          <li><a href="../contact/contact.html">contact</a></li>
+          <li><a href="../obog/obog.html">for OBOG</a></li>
+        </ul>
+      </div>
+      <div class="lower-header">
+        <nav class="menu">
+          <ul class="header-menu-list">
+            <li><a href="../index.html" class="btn4">HOME</a></li>
+            <li><a href="../about/about.html" class="btn4">about</a></li>
+            <li><a href="../member/member.html" class="btn4">member</a></li>
+            <li><a href="./resultstop.html" class="btn2">result</a></li>
+            <li><a href="../link/link.html" class="btn4">LINK</a></li>
+            <li><a href="../contact/contact.html" class="btn4">contact</a></li>
+            <li><a href="../obog/obog.html" class="btn4">OBOG</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!--header end-->
+
+    <h1 class="title">result</h1>
+
+    <!--top menu common-->
+    <section class="team-or-indivi">
+      <p class="selected-year">2024年度: </p>
+      <li class="category" onclick="dantaiButton()">団体戦試合結果</li>
+      <li class="category" onclick="kojinButton()">個人戦試合結果</li>
+    </section>
+    <section class="year-to-choose">
+      <li class="year"><a href="./results23.html">2023年度</a></li>
+      <li class="year"><a href="./results22.html">2022年度</a></li>
+      <li class="year"><a href="./results21.html">2021年度</a></li>
+      <li class="year"><a href="./results20.html">2020年度</a></li>
+      <li class="year"><a href="./results19.html">2019年度</a></li>
+      <li class="year"><a href="./results18.html">2018年度</a></li>
+      <li class="year"><a href="./results17.html">2017年度</a></li>
+      <li class="year"><a href="./results16.html">2016年度</a></li>
+      <li class="year"><a href="./results15.html">2015年度</a></li>
+      <li class="year"><a href="./results14.html">2014年度</a></li>
+      <li class="year"><a href="./results13.html">2013年度</a></li>
+      <li class="year"><a href="./results12.html">2012年度</a></li>
+      <li class="year"><a href="./results11.html">2011年度</a></li>
+      <li class="year"><a href="./results10.html">2010年度</a></li>
+    </section>
+    <!--top menu end-->
+
+    <!--scroll top-->
+    <div id="scrollToTop" onclick="scrollToTop()">
+      ↑
+    </div>
+
+    <main>
+      <!--main 団体戦-->
+      <h3 class="match-category" id="dantai">2024年度試合結果　団体戦</h3>
+
+      <!--王座 男子-->
+      <hr class="j">
+      <h4 class="match-title">全日本大学対抗王座決定試合九州地区予選　男子1部</h4>
+      <h5 class="match-title-sub">会場：鴨池テニスコート　(2024.09.05 ~ 09.11)</h5>
+      <hr class="j">
+      <p class="final-result">王座最終結果1部5位となりました。</p>
+      <h6>男子GroupB第1戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-3<br>単 0-6<br>計 0-9</th>
+          <th class="univ">福岡大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>宗藤・渡邊</td>
+          <td>1-6 5-7</td>
+          <td>牟田・小林</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>金浦・工藤</td>
+          <td>4-6 2-6</td>
+          <td>泊口・高氏</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>美野田・藤本</td>
+          <td>3-6 4-6</td>
+          <td>酒井・川崎</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>美野田和輝</td>
+          <td>1-6 0-6</td>
+          <td>田中優次</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>金浦正宗</td>
+          <td>3-6 4-6</td>
+          <td>吉原幹人</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>工藤圭悟</td>
+          <td>6-3 2-6 1-6</td>
+          <td>松本梨市</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&times;</td>
+          <td>渡邊颯真</td>
+          <td>0-6 0-6</td>
+          <td>山口世峰</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&times;</td>
+          <td>宗藤伸哉</td>
+          <td>4-6 1-6</td>
+          <td>嶽村柊太</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&times;</td>
+          <td>中村旺志朗</td>
+          <td>1-6 2-6</td>
+          <td>久野汰郎</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <h6>男子GroupB第3戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-3<br>単 0-2<br>計 0-5</th>
+          <th class="univ">九州共立大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>宗藤・渡邊</td>
+          <td>2-6 0-6</td>
+          <td>神里・中島</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>金浦・工藤</td>
+          <td>1-6 0-6</td>
+          <td>大城・川邉</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>美野田・藤本</td>
+          <td>2-6 6-3 [7-10]</td>
+          <td>仲間・林</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>-</td>
+          <td>渡邊颯真</td>
+          <td>(打ち切り)</td>
+          <td>神里誓大</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>工藤圭悟</td>
+          <td>5-7 1-6</td>
+          <td>大城盛弥</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>-</td>
+          <td>美野田和輝</td>
+          <td>(打ち切り)</td>
+          <td>中島大和</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>-</td>
+          <td>金浦正宗</td>
+          <td>4-6 4-3 (打ち切り)</td>
+          <td>川邉一真</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>-</td>
+          <td>宗藤伸哉</td>
+          <td>(打ち切り)</td>
+          <td>仲間大倖</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&times;</td>
+          <td>中村旺志朗</td>
+          <td>5-7 0-6</td>
+          <td>新開大輝</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <h6>男子5位・6位決定戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&cir;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 2-1<br>単 3-1<br>計 5-2</th>
+          <th class="univ">熊本学園大学</th>
+          <th class="worl">&times;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&cir;</td>
+          <td>宮川・宗藤</td>
+          <td>6-3 6-3</td>
+          <td>原田・藤本</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&cir;</td>
+          <td>金浦・工藤</td>
+          <td>6-5 7-5</td>
+          <td>内田・本</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>藤本・美野田</td>
+          <td>6-4 2-6 [8-10]</td>
+          <td>桑原・中尾</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>-</td>
+          <td>工藤圭悟</td>
+          <td>5-2 (打ち切り)</td>
+          <td>桑原昴汰</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&cir;</td>
+          <td>美野田和輝</td>
+          <td>6-3 6-1</td>
+          <td>本剛士</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>渡邊颯真</td>
+          <td>1-6 6-4 1-6</td>
+          <td>内田彪賀</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>-</td>
+          <td>金浦正宗</td>
+          <td>7-5 5-0 ret</td>
+          <td>藤本秀</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>-</td>
+          <td>宗藤伸哉</td>
+          <td>4-6 6-0 1-1 (打ち切り)</td>
+          <td>原田愛大</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&cir;</td>
+          <td>渡邊颯真</td>
+          <td>6-4 6-1</td>
+          <td>上田平幸翔</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+
+      <br>
+      <br>
+      <br>
+    
+      <!--王座 女子-->
+      <hr class="j">
+      <h4 class="match-title">全日本大学対抗王座決定試合九州地区予選　女子1部</h4>
+      <h5 class="match-title-sub">会場：鴨池テニスコート　(2024.09.05 ~ 09.11)</h5>
+      <hr class="j">
+      <p class="final-result">王座最終結果1部5位となりました。</p>
+      <h6>女子GroupA第1戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-2<br>単 0-3<br>計 0-5</th>
+          <th class="univ">福岡大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>山下・吉川</td>
+          <td>0-6 1-6</td>
+          <td>伊賀上・紫村</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>山田・今村</td>
+          <td>1-6 0-6</td>
+          <td>済陽・吉野</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>山下真央</td>
+          <td>6-0 0-6 0-6</td>
+          <td>畑田優奈</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>吉川翠咲</td>
+          <td>6-0 0-6 0-6</td>
+          <td>秦芽生</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>中尾凛香</td>
+          <td>6-0 0-6 0-6</td>
+          <td>片山沙咲</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <h6>女子GroupA第3戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-2<br>単 0-1<br>計 0-3</th>
+          <th class="univ">長崎国際大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>山下・中村</td>
+          <td>1-6 0-6</td>
+          <td>董・下地</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>吉川・今村</td>
+          <td>1-6 2-6</td>
+          <td>土田・藤原</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>-</td>
+          <td>中尾凛香</td>
+          <td>(打ち切り)</td>
+          <td>前橋莉音</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>-</td>
+          <td>山下真央</td>
+          <td>3-6 0-1 (打ち切り)</td>
+          <td>荒木美鈴</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>山田一花</td>
+          <td>3-6 0-6</td>
+          <td>柳原花音</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <h6>女子5位・6位決定戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-2<br>単 0-1<br>計 0-3</th>
+          <th class="univ">西南学院大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>中村・今村</td>
+          <td>0-6 1-6</td>
+          <td>床田・仲町</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>山下・吉川</td>
+          <td>1-6 6-3 [2-10]</td>
+          <td>永野・小山</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>-</td>
+          <td>中村日向子</td>
+          <td>(打ち切り)</td>
+          <td>床田真唯</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>山下真央</td>
+          <td>1-6 2-6</td>
+          <td>仲町眞由子</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>-</td>
+          <td>吉川翠咲</td>
+          <td>2-6 2-5(打ち切り)</td>
+          <td>永野夏帆</td>
+          <td>-</td>
+        </tr>
+      </table>
+
+      <br>
+      <br>
+      <br>
+
+      <!--鹿大戦 男子-->
+      <hr class="j">
+      <h4 class="match-title">2024年度九州大学対鹿児島大学練習試合　男子</h4>
+      <h5 class="match-title-sub">会場:九州大学テニスコート　(2024.08.25)</h5>
+      <hr class="j">
+      <p class="final-result">結果は九州大学の勝利となりました。</p>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&cir;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 3-1<br>単 7-0<br>計 10-1</th>
+          <th class="univ">鹿児島大学</th>
+          <th class="worl">&times;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&cir;</td>
+          <td>宮川・宗藤</td>
+          <td>7-6(7) 7-5</td>
+          <td>山﨑・小田原</td>
+          <td></td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&cir;</td>
+          <td>金浦・工藤</td>
+          <td>7-5 6-3</td>
+          <td>宮内・小野</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&cir;</td>
+          <td>美野田・藤本</td>
+          <td>6-3 7-6(4)</td>
+          <td>村岡・甲斐</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D4</td>
+          <td>&times;</td>
+          <td>渡邊・中村</td>
+          <td>6-7(3) 6-3 [2-10]</td>
+          <td>名越・新原</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&cir;</td>
+          <td>金浦正宗</td>
+          <td>6-1 7-6(1)</td>
+          <td>山﨑壮真</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&cir;</td>
+          <td>美野田和輝</td>
+          <td>6-4 7-5</td>
+          <td>宮内陸</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&cir;</td>
+          <td>工藤圭悟</td>
+          <td>7-5 6-2</td>
+          <td>村岡衛樹</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&cir;</td>
+          <td>渡邊颯真</td>
+          <td>6-2 6-3</td>
+          <td>小田原生一</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&cir;</td>
+          <td>田中真森</td>
+          <td>6-3 6-3</td>
+          <td>小野周平</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&cir;</td>
+          <td>宗藤伸哉</td>
+          <td>6-4 7-5</td>
+          <td>甲斐悟</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S7</td>
+          <td>&cir;</td>
+          <td>中村旺志朗</td>
+          <td>6-1 6-0</td>
+          <td>新原瑠</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+
+      <br>
+      <br>
+      <br>
+
+      <!--熊大戦 男子-->
+      <hr class="j">
+      <h4 class="match-title">2024年度九州大学対熊本大学定期対抗戦　男子</h4>
+      <h5 class="match-title-sub">会場:九州大学テニスコート　(2024.08.12)</h5>
+      <hr class="j">
+      <p class="final-result">結果は九州大学の勝利となりました。</p>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&cir;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 3-1<br>単 6-1<br>計 9-2</th>
+          <th class="univ">熊本大学</th>
+          <th class="worl">&times;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>金浦・工藤</td>
+          <td>4-6 4-6</td>
+          <td>藤田・築島</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&cir;</td>
+          <td>藤本・美野田</td>
+          <td>6-4 7-6(5)</td>
+          <td>笠原・染川</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&cir;</td>
+          <td>渡邊・中村</td>
+          <td>6-1 6-1</td>
+          <td>石原・加島</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D4</td>
+          <td>&cir;</td>
+          <td>中條・角谷</td>
+          <td>7-5 6-3</td>
+          <td>原田・林田</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>金浦正宗</td>
+          <td>6-3 6-7(5) 2-6</td>
+          <td>築嶋優太</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&cir;</td>
+          <td>美野田和輝</td>
+          <td>7-6(5) 3-6 6-4</td>
+          <td>藤田卓也</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&cir;</td>
+          <td>工藤圭悟</td>
+          <td>6-4 6-3</td>
+          <td>笠原和羽</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&cir;</td>
+          <td>宗藤伸哉</td>
+          <td>6-0 6-4</td>
+          <td>染川颯志</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&cir;</td>
+          <td>渡邊颯真</td>
+          <td>6-2 6-3</td>
+          <td>石原飛鳥</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&cir;</td>
+          <td>中村旺志朗</td>
+          <td>6-2 7-6(5)</td>
+          <td>加島悠有</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S7</td>
+          <td>&cir;</td>
+          <td>藤本修輔</td>
+          <td>6-1 6-3</td>
+          <td>原田真聖</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+    
+      <!--熊大戦 女子-->
+      <hr class="j">
+      <h4 class="match-title">2024年度九州大学対熊本大学定期対抗戦　女子</h4>
+      <h5 class="match-title-sub">会場:九州大学テニスコート　(2024.08.12)</h5>
+      <hr class="j">
+      <p class="final-result">結果は熊本大学の勝利となりました。</p>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 1-1<br>単 1-2<br>計 2-3</th>
+          <th class="univ">熊本大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&cir;</td>
+          <td>山下・中村</td>
+          <td>6-3 5-7 6-0</td>
+          <td>河野・嶋本</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>吉川・今村</td>
+          <td>4-6 7-5 2-6</td>
+          <td>森川・井本</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>山下真央</td>
+          <td>6-3 2-6 5-7</td>
+          <td>森川珠梨</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&cir;</td>
+          <td>吉川翠咲</td>
+          <td>6-3 6-1</td>
+          <td>井本李花</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>山田一花</td>
+          <td>0-6 0-6</td>
+          <td>河野莉子</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+
+      <br>
+      <br>
+      <br>
+
+      <!--七大戦 男子-->
+      <hr class="j">
+      <h4 class="match-title">第64回七大学総合体育大会　硬式テニスの部　男子</h4>
+      <h5 class="match-title-sub">会場:岐阜メモリアルセンター　(2024.07.08 ~ 07.11)</h5>
+      <hr class="j">
+      <p class="final-result">七大戦最終結果4位となりました。</p>
+      <h6>男子1回戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&cir;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 2-1<br>単 3-0<br>計 5-1</th>
+          <th class="univ">大阪大学</th>
+          <th class="worl">&times;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&cir;</td>
+          <td>宗藤・田中</td>
+          <td>6-3 6-0</td>
+          <td>新宅・山森</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&cir;</td>
+          <td>美野田・藤本</td>
+          <td>7-6(3) 3-6 6-1</td>
+          <td>地蔵・長谷川</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>金浦・工藤</td>
+          <td>5-7 7-6(2) 2-6</td>
+          <td>大村・和田</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&cir;</td>
+          <td>宗藤伸哉</td>
+          <td>6-4 4-6 6-1</td>
+          <td>田中匠海</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>-</td>
+          <td>田中真森</td>
+          <td>2-6 3ret2</td>
+          <td>大村泰生</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>-</td>
+          <td>美野田和輝</td>
+          <td>4-6 6ret5</td>
+          <td>和田康太郎</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>-</td>
+          <td>金浦正宗</td>
+          <td>7-6(4) 0ret5</td>
+          <td>長谷川颯汰</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&cir;</td>
+          <td>工藤圭悟</td>
+          <td>6-3 6-3</td>
+          <td>前山和諒</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&cir;</td>
+          <td>渡邊颯真</td>
+          <td>5-7 6-4 6-0</td>
+          <td>材井龍翔</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+    
+      <h6>男子準決勝</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 1-2<br>単 1-3<br>計 3-5</th>
+          <th class="univ">東北大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>宗藤・田中</td>
+          <td>2-6 6(5)-7</td>
+          <td>菅・服部</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>美野田・藤本</td>
+          <td>0-6 4-6</td>
+          <td>飯田・松藤</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&cir;</td>
+          <td>金浦・工藤</td>
+          <td>6(8)-7 6-3 6-4</td>
+          <td>近藤・守屋</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>-</td>
+          <td>金浦正宗</td>
+          <td>3ret1</td>
+          <td>松藤悠</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>宗藤伸哉</td>
+          <td>6(4)-7 4-6</td>
+          <td>飯田康介</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&cir;</td>
+          <td>美野田和輝</td>
+          <td>3-6 6-3 7-5</td>
+          <td>菅倫太郎</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&times;</td>
+          <td>渡邊颯真</td>
+          <td>0-6 2-6</td>
+          <td>服部裕太</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>-</td>
+          <td>工藤圭悟</td>
+          <td>5ret1</td>
+          <td>守屋志彦</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&times;</td>
+          <td>田中真森</td>
+          <td>6-4 0-6 1-6</td>
+          <td>内山暁士</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <h6>男子3位決定戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 2-1<br>単 2-4<br>計 4-5</th>
+          <th class="univ">京都大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&cir;</td>
+          <td>宗藤・田中</td>
+          <td>9(1)-8</td>
+          <td>中島・野崎</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&cir;</td>
+          <td>工藤・金浦</td>
+          <td>8-1</td>
+          <td>赤松・有本</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>美野田・藤本</td>
+          <td>7-9</td>
+          <td>四宮・大久保</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>宗藤伸哉</td>
+          <td>4-8</td>
+          <td>土井祐樹</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>工藤圭悟</td>
+          <td>3-8</td>
+          <td>中島海知</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&cir;</td>
+          <td>美野田和輝</td>
+          <td>8-0</td>
+          <td>赤松慧</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&times;</td>
+          <td>田中真森</td>
+          <td>3-8</td>
+          <td>四宮慧斗</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&times;</td>
+          <td>金浦正宗</td>
+          <td>1-8</td>
+          <td>大久保太陽</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&cir;</td>
+          <td>鈴木杏輔</td>
+          <td>8-3</td>
+          <td>有本築</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+
+      <br>
+      <br>
+      <br>
+    
+      <!--七大戦 女子-->
+      <hr class="j">
+      <h4 class="match-title">第64回七大学総合体育大会　硬式テニスの部　女子</h4>
+      <h5 class="match-title-sub">会場:岐阜メモリアルセンター　(2024.07.08 ~ 07.11)</h5>
+      <hr class="j">
+      <p class="final-result">七大戦最終結果4位となりました。</p>
+      <h6>女子1回戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&cir;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 2-0<br>単 1-0<br>計 3-0</th>
+          <th class="univ">名古屋大学</th>
+          <th class="worl">&times;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&cir;</td>
+          <td>吉田・吉川</td>
+          <td>6-2 6-4</td>
+          <td>深尾・高栖</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&cir;</td>
+          <td>和田・山下</td>
+          <td>6-0 6-1</td>
+          <td>伊藤・庄野</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>-</td>
+          <td>山下真央</td>
+          <td>4-6 ret</td>
+          <td>深尾初音</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>-</td>
+          <td>吉田明佑美</td>
+          <td>6-1 ret</td>
+          <td>庄野穂乃香</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&cir;</td>
+          <td>和田明里沙</td>
+          <td>6-0 6-0</td>
+          <td>河合福実</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+    
+      <h6>女子準決勝</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 1-1<br>単 1-2<br>計 2-3</th>
+          <th class="univ">北海道大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>吉田・中村</td>
+          <td>3-6 2-6</td>
+          <td>松本・植野</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&cir;</td>
+          <td>和田・山下</td>
+          <td>6-3 6-3</td>
+          <td>馬詰・小嶋</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>山下真央</td>
+          <td>1-6 0-6</td>
+          <td>松本萌恵</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>吉田明佑美</td>
+          <td>6-4 6(5)-7 4-6</td>
+          <td>植野彩子</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&cir;</td>
+          <td>和田明里沙</td>
+          <td>7-5 6-1</td>
+          <td>馬詰知佐</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+    
+      <h6>女子3位決定戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-2<br>単 0-1<br>計 0-3</th>
+          <th class="univ">東京大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>吉田・中村</td>
+          <td>2-8</td>
+          <td>豊田・塚本</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>和田・山下</td>
+          <td>5-8</td>
+          <td>飛鳥井・中野</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>-</td>
+          <td>吉田明佑美</td>
+          <td>ret</td>
+          <td>中野友梨亜</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>山下真央</td>
+          <td>2-8</td>
+          <td>飛鳥井翠</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>-</td>
+          <td>和田明里沙</td>
+          <td>5ret3</td>
+          <td>豊田陽菜</td>
+          <td>-</td>
+        </tr>
+      </table>
+      
+      <br>
+      <br>
+      <br>
+
+      <!--山口大戦 女子-->
+      <hr class="j">
+      <h4 class="match-title">九州大学対山口大学練習試合　女子</h4>
+      <h5 class="match-title-sub">会場：山口大学テニスコート　(2024.06.29)</h5>
+      <hr class="j">
+      <p class="final-result">結果は山口大学の勝利となりました。</p>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 1-1<br>単 1-2<br>計 2-3</th>
+          <th class="univ">山口大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>和田・山下</td>
+          <td>1-6 6(2)-7</td>
+          <td>吉田・高橋</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&cir;</td>
+          <td>吉田・中村</td>
+          <td>6-1 4-6 6-3</td>
+          <td>岩尾・漆原</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>吉田明佑美</td>
+          <td>1-6 1-6</td>
+          <td>吉田涼音</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>和田明里沙</td>
+          <td>6-1 6-0</td>
+          <td>岩尾なごみ</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>山下真央</td>
+          <td>2-6 1-6</td>
+          <td>高橋宝良</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+
+      <br>
+      <br>
+      <br>
+    
+      <!--西南大戦 男子-->
+      <hr class="j">
+      <h4 class="match-title">2024年度九州大学対西南学院大学対抗戦　男子</h4>
+      <h5 class="match-title-sub">会場：西南学院大学テニスコート　(2024.05.19)</h5>
+      <hr class="j">
+      <p class="final-result">結果は九州大学の勝利となりました。</p>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&cir;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 3-0<br>単 3-3<br>計 6-3</th>
+          <th class="univ">西南学院大学</th>
+          <th class="worl">&times;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&cir;</td>
+          <td>工藤・金浦</td>
+          <td>1-6 6-2 6-2</td>
+          <td>川上・守田</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&cir;</td>
+          <td>宗藤・田中</td>
+          <td>6-0 2-6 6-2</td>
+          <td>堤・寺尾</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&cir;</td>
+          <td>藤本・渡邊</td>
+          <td>6-4 6-4</td>
+          <td>竹内・藤本</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&cir;</td>
+          <td>金浦正宗</td>
+          <td>6-2 6-0</td>
+          <td>川上大貴</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>宗藤伸哉</td>
+          <td>6(5)-7 6(2)-7</td>
+          <td>守田一馬</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&cir;</td>
+          <td>工藤圭悟</td>
+          <td>6-2 6-4</td>
+          <td>堤健太朗</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&times;</td>
+          <td>美野田和輝</td>
+          <td>4-6 6-3 3-6</td>
+          <td>寺尾駿</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&times;</td>
+          <td>鈴木杏輔</td>
+          <td>4-6 3-6</td>
+          <td>竹内陸</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&cir;</td>
+          <td>中村旺志朗</td>
+          <td>6-2 6-2</td>
+          <td>藤本悠生</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+    
+      <!--西南大戦 女子-->
+      <hr class="j">
+      <h4 class="match-title">2024年度九州大学対西南学院大学対抗戦　女子</h4>
+      <h5 class="match-title-sub">会場：西南学院大学テニスコート　(2024.05.19)</h5>
+      <hr class="j">
+      <p class="final-result">結果は西南学院大学の勝利となりました。</p>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-2<br>単 0-3<br>計 0-5</th>
+          <th class="univ">西南学院大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>和田・山下</td>
+          <td>4-6 6-7(3)</td>
+          <td>床田・仲町</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>吉田・岡部</td>
+          <td>1-6 2-6</td>
+          <td>水口・小山</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>山下真央</td>
+          <td>2-6 2-6</td>
+          <td>床田真唯</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>中村日向子</td>
+          <td>1-6 1-6</td>
+          <td>仲町眞由子</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>山田一花</td>
+          <td>1-6 1-6</td>
+          <td>永野夏帆</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+
+      <br>
+      <br>
+      <br>
+
+      <!--main 個人戦-->
+      <h3 class="match-category" id="kojin">2024年度試合結果　個人戦</h3>
+
+      <!--新進-->
+      
+
+      <!--室内-->
+
+
+      <!--夏季-->
+      <hr class="j">
+      <h4 class="match-title">2024年度九州学生夏季テニス選手権大会本戦出場者</h4>
+      <h5 class="match-title-sub">会場:グローバルアリーナ　(2024.08.15 ~ 08.19)</h5>
+      <hr class="j">
+      <div class="members">
+        <div>
+          <p class="sord">シングルス</p>
+          <div class="list">
+            <p class="name">金浦正宗</p>
+            <p class="name">工藤圭悟</p>
+            <p class="name">渡邊颯真</p>
+            <p class="name">美野田和輝</p>
+            <p class="name">毛利乃々香</p>
+          </div>
+        </div>
+        <div>
+          <p class="sord">ダブルス</p>
+          <div class="list">
+            <p class="name">田中・宗藤 組</p>　
+          </div>
+        </div>
+      </div>
+      <hr class="j">
+      <h4 class="match-title">2024年度九州学生夏季テニス選手権大会試合結果</h4>
+      <hr class="j">
+
+      <br>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス1R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>金浦正宗</td>
+          <td>2-8</td>
+          <td>姉川翔(長国大)</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>工藤圭悟</td>
+          <td>8-4</td>
+          <td>鵜狩良夢(長国大)</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>渡邊颯真</td>
+          <td>8-4</td>
+          <td>朝比奈琉成(日経大)</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>美野田和輝</td>
+          <td>0-8</td>
+          <td>酒井俊輔(福大)</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス2R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>渡邊颯真</td>
+          <td>3-8</td>
+          <td>吉原幹人(福大)</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>工藤圭悟</td>
+          <td>5-8</td>
+          <td>松本梨市(福大)</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子ダブルス1R</th>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>田中・宗藤</td>
+          <td>8-6</td>
+          <td>笠原・渡邉(長国大)</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子ダブルス2R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>田中・宗藤</td>
+          <td>4-8</td>
+          <td>久野・松本(福大)</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">女子シングルス1R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>毛利乃々香</td>
+          <td>0-8</td>
+          <td>吉野美桜(福大)</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+
+      <!--春季-->
+      <hr class="j">
+      <h4 class="match-title">2024年度九州学生春季テニス選手権大会本戦出場者</h4>
+      <h5 class="match-title-sub">会場:グローバルアリーナ　(2024.05.06 ~ 05.13)</h5>
+      <hr class="j">
+      <div class="members">
+        <div>
+          <p class="sord">シングルス</p>
+          <div class="list">
+            <p class="name">金浦正宗</p>
+            <p class="name">工藤圭悟</p>
+            <p class="name">鈴木杏輔</p>
+          </div>
+        </div>
+        <div>
+          <p class="sord">ダブルス</p>
+          <div class="list">
+            <p class="name">田中・宗藤 組</p>　
+          </div>
+        </div>
+      </div>
+      <hr class="j">
+      <h4 class="match-title">2024年度九州学生春季テニス選手権大会試合結果</h4>
+      <hr class="j">
+
+      <br>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス1R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>金浦正宗</td>
+          <td>4-6 6-2 1-6</td>
+          <td>内田彪賀(熊学大)</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>工藤圭悟</td>
+          <td>4-6 5-7</td>
+          <td>太田佳人(鹿体大)</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>鈴木杏輔</td>
+          <td>2-6 5-7</td>
+          <td>島田大輝(長国大)</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子ダブルス1R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>田中・宗藤</td>
+          <td>3-6 6(3)-7</td>
+          <td>山県・喜屋武(福大)</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    </main>
+    <!--main end-->
+
+
+    <!--footer common-->
+    <footer class="footer">
+      <nav class="footer-menu">
+        <ul class="footer-menu-list">
+          <li class="footer-menu"><a href="../index.html">HOME</a></li>
+          <li class="footer-menu"><a href="../link/link.html">LINK</a></li>
+          <li class="footer-menu"><a href="../about/about.html">about us</a></li>
+          <li class="footer-menu"><a href="../contact/contact.html">contact</a></li>
+          <li class="footer-menu"><a href="../member/member.html">member</a></li>
+          <li class="footer-menu"><a href="../obog/obog.html">for OBOG</a></li>
+          <li class="footer-menu"><a href="./resultstop.html">result</a></li>
+        </ul>
+      </nav>
+      <div class="footer-right">
+        <a class="footer-logo" href="../index.html">
+          <img src="../image/logo.svg" alt="QUTT-logo">
+        </a>
+        <p class="copyright">&copy;2024 Kyushu University Tennis Team; All Rights Reserved</p>
+      </div>
+    </footer>
+    <!--footer end-->
+  </body>
+</html>

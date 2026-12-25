@@ -1,0 +1,800 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE-edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="index,follow" />
+    <link rel="icon" href="./image/tennis-ball.ico" type="image/x-icon">
+    <title>九州大学硬式庭球部-2010年度試合結果</title>
+    <!--stylesheet-->
+    <script src="../style/headermenu.js"></script>
+    <script src="../style/resultsscroll.js"></script>
+    <link href="../style/common.css" rel="stylesheet">
+    <link href="../style/results.css" rel="stylesheet">
+  </head>
+  <body>
+    <!--header common-->
+    <header class="header">
+      <div class="upper-header">
+        <a class="header-logo" href="../index.html">
+          <img src="../image/logo.svg" alt="QUTT-logo">
+        </a>
+        <button class="menu-button" id="menuButton">&#9776;</button>
+        <ul class="menu-list" id="menuList">
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="./about.html">about</a></li>
+          <li><a href="../member/member.html">member</a></li>
+          <li><a href="../results/resultstop.html">result</a></li>
+          <li><a href="../link/link.html">LINK</a></li>
+          <li><a href="../contact/contact.html">contact</a></li>
+          <li><a href="../obog/obog.html">for OBOG</a></li>
+        </ul>
+      </div>
+      <div class="lower-header">
+        <nav class="menu">
+          <ul class="header-menu-list">
+            <li><a href="../index.html" class="btn4">HOME</a></li>
+            <li><a href="../about/about.html" class="btn4">about us</a></li>
+            <li><a href="../member/member.html" class="btn4">member</a></li>
+            <li><a href="./resultstop.html" class="btn2">result</a></li>
+            <li><a href="../link/link.html" class="btn4">LINK</a></li>
+            <li><a href="../contact/contact.html" class="btn4">contact</a></li>
+            <li><a href="../obog/obog.html" class="btn4">OBOG</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!--header end-->
+
+    <h1 class="title">result</h1>
+
+    <!--top menu common-->
+    <section class="team-or-indivi">
+      <p class="selected-year">2010年度: </p>
+      <li class="category" onclick="dantaiButton()">団体戦試合結果</li>
+      <li class="category" onclick="kojinButton()">個人戦試合結果</li>
+    </section>
+    <section class="year-to-choose">
+      <li class="year"><a href="./results24.html">2024年度</a></li>
+      <li class="year"><a href="./results23.html">2023年度</a></li>
+      <li class="year"><a href="./results22.html">2022年度</a></li>
+      <li class="year"><a href="./results21.html">2021年度</a></li>
+      <li class="year"><a href="./results20.html">2020年度</a></li>
+      <li class="year"><a href="./results19.html">2019年度</a></li>
+      <li class="year"><a href="./results18.html">2018年度</a></li>
+      <li class="year"><a href="./results17.html">2017年度</a></li>
+      <li class="year"><a href="./results16.html">2016年度</a></li>
+      <li class="year"><a href="./results15.html">2015年度</a></li>
+      <li class="year"><a href="./results14.html">2014年度</a></li>
+      <li class="year"><a href="./results13.html">2013年度</a></li>
+      <li class="year"><a href="./results12.html">2012年度</a></li>
+      <li class="year"><a href="./results11.html">2011年度</a></li>
+    </section>
+    <!--top menu end-->
+
+    <!--scroll top-->
+    <div id="scrollToTop" onclick="scrollToTop()">
+      ↑
+    </div>
+
+    <main>
+      <!--main 団体戦-->
+      <h3 class="match-category" id="dantai">2010年度試合結果　団体戦</h3>
+
+      <!--京大戦 男子-->
+      <hr class="j">
+      <h4 class="match-title">2010年度九州大学対京都大学定期対抗戦　男子</h4>
+      <h5 class="match-title-sub">会場：九州大学テニスコート　(2010.11.13~14)</h5>
+      <hr class="j">
+      <p class="final-result">結果は京都大学の勝利となりました。</p>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-4<br>単 1-6<br>計 1-10</th>
+          <th class="univ">京都大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td><td>前田・柳本</td><td>1-6 0-6</td><td>山下・浅井</td><td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>寺田・徳田</td>
+          <td>0-6 3-6</td>
+          <td>金城・桃野</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>新本・越智</td>
+          <td>2-6 1-6</td>
+          <td>酒徳・夏目</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D4</td>
+          <td>&times;</td>
+          <td>中島・神崎</td>
+          <td>1-6 0-6</td>
+          <td>時政・中島</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>前田浩貴</td>
+          <td>0-6 2-6</td>
+          <td>山下歩</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>下反元貴</td>
+          <td>4-6 3-6</td>
+          <td>金城信彦</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>徳田裕太郎</td>
+          <td>4-6 4-6</td>
+          <td>浅井大貴</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&times;</td>
+          <td>越智亮介</td>
+          <td>3-6 6-2 0-6</td>
+          <td>時政和輝</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&times;</td>
+          <td>寺田侑平</td>
+          <td>0-6 1-6</td>
+          <td>酒徳唱太</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&cir;</td>
+          <td>柳本拓志</td>
+          <td>6-3 6-2</td>
+          <td>夏目晧介</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S7</td>
+          <td>&times;</td>
+          <td>新本純己</td>
+          <td>0-6 2-6</td>
+          <td>桃野孝宏</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <br>
+      <br>
+      <br>
+
+      <!--王座 女子-->
+      <hr class="j">
+      <h4 class="match-title">全日本大学対抗王座決定試合九州地区予選　女子5部</h4>
+      <h5 class="match-title-sub">会場:九州大学農学部テニスコート　(2010.09.02 ~ 09.08)</h5>
+      <hr class="j">
+      <p class="final-result"></p>
+      <h6>女子リーグ第1戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&cir;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 2-0<br>単 2-1<br>計 4-1</th>
+          <th class="univ">九州産業大学</th>
+          <th class="worl">&times;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&cir;</td>
+          <td>平田・吉留</td>
+          <td>6-2 7-5</td>
+          <td>早田・杉野</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&cir;</td>
+          <td>小松・木佐貫</td>
+          <td>6-3 6-2</td>
+          <td>下境田・池田</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>小松明日佳</td>
+          <td>2-6 2-6</td>
+          <td>早田</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&cir;</td>
+          <td>平田衣乃</td>
+          <td>6-3 2-6 6-2</td>
+          <td>杉野</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&cir;</td>
+          <td>吉留彩</td>
+          <td>7-5 6-4</td>
+          <td>下境田</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+    
+      <h6>女子リーグ第2戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&cir;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 1-1<br>単 2-1<br>計 3-1</th>
+          <th class="univ">北九州市立大学</th>
+          <th class="worl">&times;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&cir;</td>
+          <td>平田・吉留</td>
+          <td>6-2 7-5</td>
+          <td>早田・杉野</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&cir;</td>
+          <td>小松・木佐貫</td>
+          <td>6-3 6-2</td>
+          <td>下境田・池田</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>小松明日佳</td>
+          <td>2-6 2-6</td>
+          <td>早田</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&cir;</td>
+          <td>平田衣乃</td>
+          <td>6-3 2-6 6-2</td>
+          <td>杉野</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&cir;</td>
+          <td>吉留彩</td>
+          <td>7-5 6-4</td>
+          <td>下境田</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+
+      <br>
+      <br>
+      <br>
+    
+      <!--七大戦 男子-->
+      <hr class="j">
+      <h4 class="match-title">第49回七大学総合体育大会　硬式テニスの部　男子</h4>
+      <h5 class="match-title-sub">会場:三重県桑名市総合運動公園テニスコート　(2010.07.06 ~ 07.08)</h5>
+      <hr class="j">
+      <p class="final-result">七大戦最終結果5位となりました。</p>
+      <h6>男子一回戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-3<br>単 0-4<br>計 0-7</th>
+          <th class="univ">東京大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>田中・成川</td>
+          <td>3-6 3-6</td>
+          <td>小林井上</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>菅・田上</td>
+          <td>6-4 3-6 1-6</td>
+          <td>大辻・浜辺</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>前田・下反</td>
+          <td>6-4 4-6 3-6</td>
+          <td>深瀬・栗川</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>田上慧志</td>
+          <td>7(4)6 4-6 2-6</td>
+          <td>大辻恵介</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>田中康平</td>
+          <td>3-6 3-6</td>
+          <td>小林憲太</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>下反元基</td>
+          <td>5-5ret</td>
+          <td>井上智之</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&times;</td>
+          <td>菅弘樹</td>
+          <td>6-3 0-2ret</td>
+          <td>深瀬浩希</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&times;</td>
+          <td>前田浩貴</td>
+          <td>1-6 2-6</td>
+          <td>浜辺祐一郎</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&times;</td>
+          <td>森崎裕</td>
+          <td>2-6 6(6)7</td>
+          <td>栗川義峻</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <h6>男子5-6位決定戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&cir;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 2-1<br>単 3-3<br>計 5-4</th>
+          <th class="univ">北海道大学</th>
+          <th class="worl">&times;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>田上・田中</td>
+          <td>6-4 1-6 4-6</td>
+          <td>森・千葉</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&cir;</td>
+          <td>前田・下反</td>
+          <td>6-4 4-6 6-2</td>
+          <td>和泉・小橋</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&cir;</td>
+          <td>菅・成川</td>
+          <td>4-6 6-3 6-3</td>
+          <td>山本・雨宮</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&cir;</td>
+          <td>田上慧志</td>
+          <td>7(4)-6 6(3)-7 7(9)-6</td>
+          <td>千葉政徳</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&cir;</td>
+          <td>菅弘樹</td>
+          <td>6-1 6-4</td>
+          <td>和泉公太</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>成川潤</td>
+          <td>2-6 4-6</td>
+          <td>森潤士郎</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&times;</td>
+          <td>下反元基</td>
+          <td>3-6 5-7</td>
+          <td>松浦喬</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&times;</td>
+          <td>前田浩貴</td>
+          <td>1-6 7-5 4-6</td>
+          <td>雨宮広樹</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&cir;</td>
+          <td>森崎裕</td>
+          <td>6-3 6-2</td>
+          <td>浄土嵩嗣</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+
+      <br>
+      <br>
+      <br>
+    
+      <!--七大戦 女子-->
+      <hr class="j">
+      <h4 class="match-title">第49回七大学総合体育大会　硬式テニスの部　女子</h4>
+      <h5 class="match-title-sub">会場:三重県桑名市総合運動公園テニスコート　(2010.07.06 ~ 07.08)</h5>
+      <hr class="j">
+      <p class="final-result">七大戦最終結果6位となりました。</p>
+      <h6>女子一回戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-2<br>単 0-1<br>計 0-5</th>
+          <th class="univ">大阪大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>平田・吉留</td>
+          <td>1-6 3-6</td>
+          <td>上田・瀬川</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>小松・木佐貫</td>
+          <td>2-6 2-6</td>
+          <td>矢地・佐伯</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>小松明日佳</td>
+          <td>5-7 2-6</td>
+          <td>矢地紗代子</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>平田衣乃</td>
+          <td>3-6 0-6</td>
+          <td>上田瑠香</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>吉留彩</td>
+          <td>6-3 3-6 0-6</td>
+          <td>佐伯郁乃</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <h6>女子5-6位決定戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 1-1<br>単 1-2<br>計 2-3</th>
+          <th class="univ">京都大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>小松・木佐貫</td>
+          <td>0-6 3-6</td>
+          <td>黒木・池田</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&cir;</td>
+          <td>平田・吉留</td>
+          <td>6-3 6-0</td>
+          <td>堀・笠原</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>小松明日佳</td>
+          <td>2-6 2-6</td>
+          <td>笠原希美</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&cir;</td>
+          <td>平田衣乃</td>
+          <td>6-4 6-1</td>
+          <td>堀祥子</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>吉留彩</td>
+          <td>0-6 1-6</td>
+          <td>池田法子</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+      
+      <br>
+      <br>
+      <br>
+
+      <!--main 個人戦-->
+      <h3 class="match-category" id="kojin">2010年度試合結果　個人戦</h3>
+
+      <!--夏季-->
+      <hr class="j">
+      <h4 class="match-title">2010年度九州学生夏季テニス選手権大会本戦出場者</h4>
+      <h5 class="match-title-sub">会場:グローバルアリーナ　(2010.08.14 ~ 08.19)</h5>
+      <hr class="j">
+      <div class="members">
+        <div>
+          <p class="sord">シングルス</p>
+          <div class="list">
+            <p class="name">田上慧志</p>
+            <p class="name">菅弘樹</p>
+            <p class="name">森崎裕</p>
+          </div>
+        </div>
+        <div>
+          <p class="sord">ダブルス</p>
+          <div class="list">
+            <p class="name">菅・田中 組</p>
+          </div>
+        </div>
+      </div>
+
+      <hr class="j">
+      <h4 class="match-title">2010年度九州学生夏季テニス選手権大会試合結果</h4>
+      <hr class="j">
+
+      <br>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス1R</th>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>田上慧志</td> 
+          <td>6-1 6-3</td>
+          <td>小林遼（西南大）</td> 
+          <td>&times;</td> 
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>菅弘樹</td> 
+          <td>6-4 6-1</td>
+          <td>吉村大知（鹿大）</td> 
+          <td>&times;</td> 
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>森崎裕</td> 
+          <td>1-6 0-6</td>
+          <td>塗木裕也（福大）</td> 
+          <td>&cir;</td> 
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス2R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>田上慧志</td> 
+          <td>0-6 3-6</td>
+          <td>築地涼介（福大）</td> 
+          <td>&cir;</td> 
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>菅弘樹</td> 
+          <td>7-5 6-3</td>
+          <td>明石祐樹（福工大）</td> 
+          <td>&times;</td> 
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス3R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>菅弘樹</td> 
+          <td>2-6 3-6</td>
+          <td>徳重孝典（福大）</td> 
+          <td>&cir;</td> 
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子ダブルス1R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>菅・田中</td> 
+          <td>2-6 2-6</td>
+          <td>新名・加治（福大）</td> 
+          <td>&cir;</td> 
+        </tr>
+      </table>
+    
+      <br>
+      <br>
+
+      <!--春季-->
+      <hr class="j">
+      <h4 class="match-title">2010年度九州学生春季テニス選手権大会本戦出場者</h4>
+      <h5 class="match-title-sub">会場:九州国際テニスクラブ　(2010.05.26 ~ 05.31)</h5>
+      <hr class="j">
+      <div class="members">
+        <div>
+          <p class="sord">シングルス</p>
+          <div class="list">
+            <p class="name">田上慧志</li>
+            <p class="name">菅弘樹</li>
+          </div>
+        </div>
+        <div>
+          <p class="sord">ダブルス</p>
+          <div class="list">
+            <p class="name">菅・田中 組</li>　
+          </div>
+        </div>
+      </div>
+      <hr class="j">
+      <h4 class="match-title">2010年度九州学生春季テニス選手権大会試合結果</h4>
+      <hr class="j">
+
+      <br>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス1R</th>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>田上慧志</td> 
+          <td>6-3 6-3</td>
+          <td>日高大知（福大）</td> 
+          <td>&times;</td> 
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>菅弘樹</td> 
+          <td>4-6 3-6</td>
+          <td>蛯原正貴（鹿大）</td> 
+          <td>&cir;</td> 
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス2R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>田上慧志</td> 
+          <td>4-6 3-6</td>
+          <td>塗木裕也（福大）</td> 
+          <td>&cir;</td> 
+        </tr>
+      </table>
+    
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子ダブルス1R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>菅・田中</td> 
+          <td>0-6 1-6</td>
+          <td>徳重・築地（福大）</td> 
+          <td>&cir;</td> 
+        </tr>
+      </table>
+    </main>
+    <!--main end-->
+
+
+    <!--footer common-->
+    <footer class="footer">
+      <nav class="footer-menu">
+        <ul class="footer-menu-list">
+          <li class="footer-menu"><a href="../index.html">HOME</a></li>
+          <li class="footer-menu"><a href="../link/link.html">LINK</a></li>
+          <li class="footer-menu"><a href="../about/about.html">about us</a></li>
+          <li class="footer-menu"><a href="../contact/contact.html">contact</a></li>
+          <li class="footer-menu"><a href="../member/member.html">member</a></li>
+          <li class="footer-menu"><a href="../obog/obog.html">for OBOG</a></li>
+          <li class="footer-menu"><a href="./resultstop.html">result</a></li>
+        </ul>
+      </nav>
+      <div class="footer-right">
+        <a class="footer-logo" href="../index.html">
+          <img src="../image/logo.svg" alt="QUTT-logo">
+        </a>
+        <p class="copyright">&copy;2024 Kyushu University Tennis Team; All Rights Reserved</p>
+      </div>
+    </footer>
+    <!--footer end-->
+  </body>
+</html>

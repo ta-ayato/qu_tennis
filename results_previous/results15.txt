@@ -1,0 +1,928 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE-edge" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <meta name="robots" content="index,follow" />
+    <link rel="icon" href="./image/tennis-ball.ico" type="image/x-icon">
+    <title>九州大学硬式庭球部-2015年度試合結果</title>
+    <!--stylesheet-->
+    <script src="../style/headermenu.js"></script>
+    <script src="../style/resultsscroll.js"></script>
+    <link href="../style/common.css" rel="stylesheet">
+    <link href="../style/results.css" rel="stylesheet">
+  </head>
+  <body>
+    <!--header common-->
+    <header class="header">
+      <div class="upper-header">
+        <a class="header-logo" href="../index.html">
+          <img src="../image/logo.svg" alt="QUTT-logo">
+        </a>
+        <button class="menu-button" id="menuButton">&#9776;</button>
+        <ul class="menu-list" id="menuList">
+          <li><a href="../index.html">HOME</a></li>
+          <li><a href="./about.html">about us</a></li>
+          <li><a href="../member/member.html">member</a></li>
+          <li><a href="../results/resultstop.html">result</a></li>
+          <li><a href="../link/link.html">LINK</a></li>
+          <li><a href="../contact/contact.html">contact</a></li>
+          <li><a href="../obog/obog.html">for OBOG</a></li>
+        </ul>
+      </div>
+      <div class="lower-header">
+        <nav class="menu">
+          <ul class="header-menu-list">
+            <li><a href="../index.html" class="btn4">HOME</a></li>
+            <li><a href="../about/about.html" class="btn4">about</a></li>
+            <li><a href="../member/member.html" class="btn4">member</a></li>
+            <li><a href="./resultstop.html" class="btn2">result</a></li>
+            <li><a href="../link/link.html" class="btn4">LINK</a></li>
+            <li><a href="../contact/contact.html" class="btn4">contact</a></li>
+            <li><a href="../obog/obog.html" class="btn4">OBOG</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+    <!--header end-->
+
+    <h1 class="title">result</h1>
+
+    <!--top menu common-->
+    <section class="team-or-indivi">
+      <p class="selected-year">2015年度: </p>
+      <li class="category" onclick="dantaiButton()">団体戦試合結果</li>
+      <li class="category" onclick="kojinButton()">個人戦試合結果</li>
+    </section>
+    <section class="year-to-choose">
+      <li class="year"><a href="./results24.html">2024年度</a></li>
+      <li class="year"><a href="./results23.html">2023年度</a></li>
+      <li class="year"><a href="./results22.html">2022年度</a></li>
+      <li class="year"><a href="./results21.html">2021年度</a></li>
+      <li class="year"><a href="./results20.html">2020年度</a></li>
+      <li class="year"><a href="./results19.html">2019年度</a></li>
+      <li class="year"><a href="./results18.html">2018年度</a></li>
+      <li class="year"><a href="./results17.html">2017年度</a></li>
+      <li class="year"><a href="./results16.html">2016年度</a></li>
+      <li class="year"><a href="./results14.html">2014年度</a></li>
+      <li class="year"><a href="./results13.html">2013年度</a></li>
+      <li class="year"><a href="./results12.html">2012年度</a></li>
+      <li class="year"><a href="./results11.html">2011年度</a></li>
+      <li class="year"><a href="./results10.html">2010年度</a></li>
+    </section>
+    <!--top menu end-->
+
+    <!--scroll top-->
+    <div id="scrollToTop" onclick="scrollToTop()">
+      ↑
+    </div>
+
+    <main>
+      <!--main 団体戦-->
+      <h3 class="match-category" id="dantai">2015年度試合結果　団体戦</h3>
+    
+      <!--京大戦 男子-->
+      <hr class="j">
+      <h4 class="match-title">2015年度九州大学対京都大学定期対抗戦　男子</h4>
+      <h5 class="match-title-sub">会場：京都大学テニスコート　(2015.12.05)</h5>
+      <hr class="j">
+      <p class="final-result">結果は京都大学の勝利となりました。</p>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 1-3<br>単 1-6<br>計 2-9</th>
+          <th class="univ">京都大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&cir;</td>
+          <td>山之内・伊南</td>
+          <td>3-6 6-3 7-6(1)</td>
+          <td>沼田・中村</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>源・石木</td>
+          <td>0-6 1-6</td>
+          <td>堀内・今永</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>西中・竹原</td>
+          <td>2-6 0-6</td>
+          <td>井上・辰巳</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D4</td>
+          <td>&times;</td>
+          <td>豊國・前田</td>
+          <td>2-6 1-6</td>
+          <td>岡本・田村</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>西中隆志郎</td>
+          <td>1-6 0-6</td>
+          <td>田沼俊太郎</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&cir;</td>
+          <td>豊國廉太</td>
+          <td>def</td>
+          <td>中村彰吾</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>山之内大空</td>
+          <td>2-6 1-6</td>
+          <td>今永拓真</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&times;</td>
+          <td>源大樹</td>
+          <td>0-6 0-6</td>
+          <td>岡本共生</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&times;</td>
+          <td>伊南佳祐</td>
+          <td>1-6 4-6</td>
+          <td>堀内周平</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&times;</td>
+          <td>前田一穂</td>
+          <td>2-6 2-6</td>
+          <td>井上侑</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S7</td>
+          <td>&times;</td>
+          <td>竹原瑞樹</td>
+          <td>0-6 1-6</td>
+          <td>田村慎太郎</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <br>
+      <br>
+      <br>
+
+      <!--王座 男子-->
+      <hr class="j">
+      <h4 class="match-title">全日本大学対抗王座決定試合九州地区予選　男子1部</h4>
+      <h5 class="match-title-sub">会場：グローバルアリーナ　(2015.09.12 ~ 09.16)</h5>
+      <hr class="j">
+      <p class="final-result">王座最終結果3部降格となりました。</p>
+      <h6>男子リーグ第1戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 1-2<br>単 3-3<br>計 4-5</th>
+          <th class="univ">熊本学園大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&cir;</td>
+          <td>隠田・亀井</td>
+          <td>6-3 7-5</td>
+          <td>紡方・坂井</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>木下・山之内</td>
+          <td>4-6 4-6</td>
+          <td>永井・三宅</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>白水・堀池</td>
+          <td>6-4 2-6 1-6</td>
+          <td>宮本・高田</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&cir;</td>
+          <td>亀井一貴</td>
+          <td>7(6)6 6-0</td>
+          <td>三宅敦也</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>隠田圭典</td>
+          <td>4-6 0-6</td>
+          <td>高田鉄平</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>堀池洋祐</td>
+          <td>1-6 5-7</td>
+          <td>永井慶人</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&cir;</td>
+          <td>山之内大空</td>
+          <td>6-3 6-2</td>
+          <td>宮本光</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&cir;</td>
+          <td>木下康平</td>
+          <td>6-4 3-6 6-3</td>
+          <td>古橋直也</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&times;</td>
+          <td>白水涼佑</td>
+          <td>6-4 5-7 6(4)7</td>
+          <td>渡部理久</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <h6>男子リーグ第2戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 1-2<br>単 1-5<br>計 2-7</th>
+          <th class="univ">鹿児島大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&cir;</td>
+          <td>隠田・亀井</td>
+          <td>5-7 6-3 6-4</td>
+          <td>下館・小田原</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>白水・堀池</td>
+          <td>2-6 2-6</td>
+          <td>糸山・恒吉</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>木下・山之内</td>
+          <td>3-6 2-6</td>
+          <td>坂口・成松</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>亀井一貴</td>
+          <td>2-6 7-5 4-6</td>
+          <td>糸山隆介</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&cir;</td>
+          <td>隠田圭典</td>
+          <td>6-0 6-2</td>
+          <td>坂口大河</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>堀池洋祐</td>
+          <td>6-4 1-6 4-6</td>
+          <td>下館駿</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&times;</td>
+          <td>木下康平</td>
+          <td>6(4)7 6-3 1-6</td>
+          <td>深川敬弘</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&times;</td>
+          <td>山之内大空</td>
+          <td>6-3 3-6 3-6</td>
+          <td>成松貴大</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&times;</td>
+          <td>白水涼佑</td>
+          <td>3-6 3-6</td>
+          <td>恒吉祐成</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <h6>男子リーグ第3戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-3<br>単 0-6<br>計 0-9</th>
+          <th class="univ">熊本大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>白水・山之内</td>
+          <td>4-6 3-6</td>
+          <td>宮原・今平</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>竹原・西中</td>
+          <td>1-6 2-6</td>
+          <td>木下・二子石</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>源・石木</td>
+          <td>1-6 0-6</td>
+          <td>佐藤・吉田</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>堀池洋祐</td>
+          <td>5-7 2-6</td>
+          <td>木下浩樹</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>山之内大空</td>
+          <td>6(6)7 4-6</td>
+          <td>吉田大晃</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>白水涼佑</td>
+          <td>0-6 1-6</td>
+          <td>二子石哲也</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&times;</td>
+          <td>石木克裕</td>
+          <td>0-6 2-6</td>
+          <td>今平拓郎</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&times;</td>
+          <td>西中隆志郎</td>
+          <td>2-6 1-6</td>
+          <td>佐藤拓哉</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&times;</td>
+          <td>豊國廉太</td>
+          <td>1-6 0-6</td>
+          <td>林駿汰</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <h6>男子2部・3部入れ替え戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-3<br>単 3-3<br>計 3-6</th>
+          <th class="univ">佐賀大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>隠田・亀井</td>
+          <td>3-6 7(5)6 5-7</td>
+          <td>中村・木戸</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>源・石木</td>
+          <td>1-6 0-6</td>
+          <td>市丸・安部</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>白水・山之内</td>
+          <td>2-6 5-7</td>
+          <td>松永・西村</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&cir;</td>
+          <td>亀井一貴</td>
+          <td>3-4 ret</td>
+          <td>木戸雄介</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&cir;</td>
+          <td>隠田圭典</td>
+          <td>1-4 ret</td>
+          <td>中村正太</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>石木克裕</td>
+          <td>1-6 1-6</td>
+          <td>市丸龍</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&times;</td>
+          <td>西中隆志郎</td>
+          <td>2-6 4-6</td>
+          <td>松永和樹</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&times;</td>
+          <td>白水涼佑</td>
+          <td>0-6 1-6</td>
+          <td>安部駿志</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&cir;</td>
+          <td>山之内大空</td>
+          <td>7-5 4-3 ret</td>
+          <td>鈴木一輝</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+
+      <br>
+      <br>
+      <br>
+    
+    <!--七大戦 男子-->
+    <hr class="j">
+      <h4 class="match-title">第54回七大学総合体育大会　硬式テニスの部　男子</h4>
+      <h5 class="match-title-sub">会場:仙台市泉総合運動場　(2015.07.04 ~ 07.06)</h5>
+      <hr class="j">
+      <p class="final-result">七大戦最終結果6位となりました。</p>
+      <h6>男子一回戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-3<br>単 0-6<br>計 0-9</th>
+          <th class="univ">名古屋大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>山之内・福田</td>
+          <td>2-6 2-6</td>
+          <td>林・斎藤</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>高城・森</td>
+          <td>3-6 3-6</td>
+          <td>光行・大長</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>西中・源</td>
+          <td>2-6 3-6</td>
+          <td>小野・奥</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>山之内大空</td>
+          <td>2-6 2-6</td>
+          <td>片山裕佑</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>高城大輝</td>
+          <td>3-6 3-6</td>
+          <td>奥安人夢</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>森拓也</td>
+          <td>2-6 3-6</td>
+          <td>今泉翔</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&times;</td>
+          <td>福田泰樹</td>
+          <td>2-6 2-6</td>
+          <td>小野裕太郎</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&times;</td>
+          <td>西中隆志郎</td>
+          <td>0-6 2-6</td>
+          <td>林田翔太</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&times;</td>
+          <td>源大樹</td>
+          <td>0-6 0-6</td>
+          <td>斎藤滉平</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+    
+      <h6>男子5-7位決定戦</h6>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-3<br>単 0-2<br>計 0-5</th>
+          <th class="univ">大阪大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>高城・森</td>
+          <td>0-6 3-6</td>
+          <td>東・日高</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>山之内・福田</td>
+          <td>6-4 5-7 3-6 </td>
+          <td>中西・池田</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>源・石木</td>
+          <td>0-6 2-6</td>
+          <td>森本・脇迫</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>-</td>
+          <td>山之内大空</td>
+          <td>打ち切り</td>
+          <td>東裕介</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>-</td>
+          <td>源大樹</td>
+          <td>打ち切り</td>
+          <td>中西裕之</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>-</td>
+          <td>森拓也</td>
+          <td>打ち切り</td>
+          <td>池田光浩</td>
+          <td>-</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&times;</td>
+          <td>高城大輝</td>
+          <td>0-6 0-6</td>
+          <td>森本圭</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&times;</td>
+          <td>西中隆志郎</td>
+          <td>1-6 1-6</td>
+          <td>篠原健太</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>-</td>
+          <td>福田泰樹</td>
+          <td>打ち切り</td>
+          <td>脇迫</td>
+          <td>-</td>
+        </tr>-</td>
+        </tr>
+      </table>
+
+      <br>
+      <br>
+      <br>
+
+      <!--熊大戦 男子-->
+      <hr class="j">
+      <h4 class="match-title">2015年度九州大学対熊本大学定期対抗戦　男子</h4>
+      <h5 class="match-title-sub">会場:九州大学テニスコート　(2015.07.15)</h5>
+      <hr class="j">
+      <p class="final-result">結果は九州大学の勝利となりました。</p>
+      <table class="results">
+        <tr>
+          <th class="total">total</th>
+          <th class="worl">&times;</th>
+          <th class="univ">九州大学</th>
+          <th class="score">複 0-4<br>単 2-5<br>計 2-9</th>
+          <th class="univ">熊本大学</th>
+          <th class="worl">&cir;</th>
+        </tr>
+        <tr>
+          <td>D1</td>
+          <td>&times;</td>
+          <td>山之内・福田</td>
+          <td>3-6 6(4)-7</td>
+          <td>登・二子石</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D2</td>
+          <td>&times;</td>
+          <td>高城・森</td>
+          <td>1-6 6(6)-7</td>
+          <td>佐藤・吉田</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D3</td>
+          <td>&times;</td>
+          <td>西中・竹原</td>
+          <td>3-6 1-6</td>
+          <td>北村・林</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>D4</td>
+          <td>&times;</td>
+          <td>源・石木</td>
+          <td>2-6 3-6</td>
+          <td>山口・中島</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S1</td>
+          <td>&times;</td>
+          <td>福田泰樹</td>
+          <td>4-6 4-6</td>
+          <td>二子石哲也</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S2</td>
+          <td>&times;</td>
+          <td>山之内大空</td>
+          <td>6-4 3-6 4-6</td>
+          <td>吉田大晃</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S3</td>
+          <td>&times;</td>
+          <td>森拓也</td>
+          <td>7-5 5-7 3-6</td>
+          <td>佐藤卓哉</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S4</td>
+          <td>&cir;</td>
+          <td>西中隆志郎</td>
+          <td>6-1 6-3</td>
+          <td>登直幹</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S5</td>
+          <td>&times;</td>
+          <td>石木克祐</td>
+          <td>3-6 1-6</td>
+          <td>中島大佑</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>S6</td>
+          <td>&cir;</td>
+          <td>源大樹</td>
+          <td>7-6(3) 6-2</td>
+          <td>北村豪</td>
+          <td>&times;</td>
+        </tr>
+        <tr>
+          <td>S7</td>
+          <td>&times;</td>
+          <td>高城大輝</td>
+          <td>3-6 0-6</td>
+          <td>山口翔平</td>
+          <td>&cir;</td>
+        </tr>
+      </table>
+      
+      <br>
+      <br>
+      <br>
+
+      <!--main 個人戦-->
+      <h3 class="match-category" id="kojin">2015年度試合結果　個人戦</h3>
+
+      <!--春季-->
+      <hr class="j">
+      <h4 class="match-title">2015年度九州学生春季テニス選手権大会本戦出場者</h4>
+      <h5 class="match-title-sub">会場:グローバルアリーナ　(2015.05.08 ~ 05.15)</h5>
+      <hr class="j">
+      <div class="members">
+        <div>
+          <p class="sord">シングルス</p>
+          <div class="list">
+            <p class="name">隠田圭典</li>
+            <p class="name">亀井一貴</li>
+          </div>
+        </div>
+        <div>
+          <p class="sord">ダブルス</p>
+          <div class="list">
+            <p class="name">隠田・木下(熊大) 組</li>
+          </div>
+        </div>
+      </div>
+      <hr class="j">
+      <h4 class="match-title">2015年度九州学生春季テニス選手権大会試合結果</h4>
+      <hr class="j">
+
+      <br>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス1R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>隠田圭典</td>
+          <td>1-6 1-6</td>
+          <td>坂本悠輔(九共大)</td>
+          <td>&cir;</td>
+        </tr>
+        <tr>
+          <td>&cir;</td>
+          <td>亀井一貴</td>
+          <td>6-3 6-3</td>
+          <td>原口貴博(九共大)</td>
+          <td>&times;</td>
+        </tr>
+      </table>
+
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子シングルス2R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>亀井一貴</td> 
+          <td>2-6 2-6</td>
+          <td>賀川拓也(福大)</td> 
+          <td>&cir;</td> 
+        </tr>
+      </table>
+    
+      <table class="results-kojin">
+        <tr>
+          <th colspan="5" class="table-title">男子ダブルス1R</th>
+        </tr>
+        <tr>
+          <td>&times;</td>
+          <td>亀井・木下(熊大)</td> 
+          <td>3-6 3-6</td>
+          <td>東・出水(西南大)</td> 
+          <td>&cir;</td> 
+        </tr>
+      </table>
+    </main>
+    <!--main end-->
+
+
+    <!--footer common-->
+    <footer class="footer">
+      <nav class="footer-menu">
+        <ul class="footer-menu-list">
+          <li class="footer-menu"><a href="../index.html">HOME</a></li>
+          <li class="footer-menu"><a href="../link/link.html">LINK</a></li>
+          <li class="footer-menu"><a href="../about/about.html">about us</a></li>
+          <li class="footer-menu"><a href="../contact/contact.html">contact</a></li>
+          <li class="footer-menu"><a href="../member/member.html">member</a></li>
+          <li class="footer-menu"><a href="../obog/obog.html">for OBOG</a></li>
+          <li class="footer-menu"><a href="./resultstop.html">result</a></li>
+        </ul>
+      </nav>
+      <div class="footer-right">
+        <a class="footer-logo" href="../index.html">
+          <img src="../image/logo.svg" alt="QUTT-logo">
+        </a>
+        <p class="copyright">&copy;2024 Kyushu University Tennis Team; All Rights Reserved</p>
+      </div>
+    </footer>
+    <!--footer end-->
+  </body>
+</html>
