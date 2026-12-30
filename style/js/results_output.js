@@ -178,9 +178,11 @@ function renderIndividualEvent(tournament) {
         }
     });
 
+    const entryLabel = tournament.id.includes("yosen") ? "予選出場者" : "本戦出場者";
+
     let eventHtml = `
         <hr class="j">
-        <h4 class="match-title">${tournament.title}本戦出場者</h4>
+        <h4 class="match-title">${tournament.title}${entryLabel}</h4>
         <h5 class="match-title-sub">会場：${tournament.location || ''} (${tournament.date})</h5>
         <hr class="j">
         <div class="members">
@@ -217,51 +219,6 @@ function renderIndividualEvent(tournament) {
         <hr class="j">
         <br>
     `;
-
-
-    //インカレ用
-    if(tournament.id.includes("incare")){
-    eventHtml = `
-        <hr class="j">
-        <h4 class="match-title">${tournament.title}出場者</h4>
-        <h5 class="match-title-sub">会場：${tournament.location || ''} (${tournament.date})</h5>
-        <hr class="j">
-        <div class="members">
-    `;
-
-    if (singlesPlayers.size > 0) {
-        eventHtml += `
-            <div>
-                <p class="sord">シングルス</p>
-                <div class="list">
-                    ${[...singlesPlayers].map(name => `<p class="name">${name}</p>`).join('')}
-                </div>
-            </div>
-        `;
-    }
-
-    if (doublesPlayers.size > 0) {
-        eventHtml += `
-            <div>
-                <p class="sord">ダブルス</p>
-                <div class="list">
-                    ${[...doublesPlayers].map(name => `<p class="name">${name.replace(/組$/, '')} 組</p>`).join('')}
-                </div>
-            </div>
-        `;
-    }
-    //ここまでインカレ用（もっといい書き方確実にあります）
-    
-    eventHtml += `</div>`;
-
-    // --- 2. 試合結果テーブルの作成 ---
-    eventHtml += `
-        <hr class="j">
-        <h4 class="match-title">${tournament.title}試合結果</h4>
-        <hr class="j">
-        <br>
-    `;
-    }
 
     // 試合を 'sub_id' (例: "男子シングルス1R") ごとにグループ化
     const groupedBySubId = relevantResults.reduce((acc, res) => {
